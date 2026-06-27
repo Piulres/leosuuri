@@ -53,11 +53,15 @@ Segmento inválido ou ausente → fallback `medical`.
 
 ```bash
 npm install
+npx playwright install chromium   # primeira vez (E2E)
 npm run dev        # http://localhost:5173
 npm run build      # dist/
-npm run test       # suite Vitest
-npm run test:coverage
+npm run test       # 25 testes Vitest
+npm run test:e2e   # 13 testes Playwright (dev)
+npm run test:all   # suíte completa + build
 ```
+
+Ver [AMBIENTE_DEV.md](./AMBIENTE_DEV.md) para guia completo do ambiente dev.
 
 ## Deploy Netlify
 

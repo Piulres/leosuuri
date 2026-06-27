@@ -2,5 +2,7 @@ node_modules/
 dist/
 .netlify/
 coverage/
+test-results/
+playwright-report/
 *.local
 .DS_Store

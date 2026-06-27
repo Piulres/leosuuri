@@ -16,7 +16,9 @@ Plataforma **Pay Per Use** multi-nicho: saúde, veterinária, odontologia, jurí
 | Documento | Descrição |
 |-----------|-----------|
 | [../tecnico/IMPLEMENTACAO.md](../tecnico/IMPLEMENTACAO.md) | Landing Vite, dataLayer, deploy Netlify |
-| [../tecnico/TESTES.md](../tecnico/TESTES.md) | Suites Vitest e smoke tests |
+| [../tecnico/AMBIENTE_DEV.md](../tecnico/AMBIENTE_DEV.md) | Setup dev, comandos, URLs de teste |
+| [../tecnico/TESTES.md](../tecnico/TESTES.md) | Matriz de testes (38 automatizados) |
+| [../tecnico/RESULTADOS_TESTES.md](../tecnico/RESULTADOS_TESTES.md) | Último run da suíte no dev |
 | [../tecnico/GTM_SETUP.md](../tecnico/GTM_SETUP.md) | Tags GTM/GA4 para o funil |
 
 ## Planos de campanha por nicho

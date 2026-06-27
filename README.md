@@ -6,9 +6,11 @@
 
 ```bash
 npm install
+npx playwright install chromium   # primeira vez
 npm run dev      # landing em http://localhost:5173
-npm run test     # testes Vitest
-npm run build    # build Netlify → dist/
+npm run test     # 25 testes Vitest
+npm run test:e2e # 13 testes E2E no browser
+npm run test:all # suíte completa + build
 ```
 
 ### URLs de teste por nicho
@@ -36,8 +38,10 @@ npm run build    # build Netlify → dist/
 
 | Recurso | Caminho |
 |---------|---------|
+| Ambiente dev | [docs/tecnico/AMBIENTE_DEV.md](docs/tecnico/AMBIENTE_DEV.md) |
 | Implementação | [docs/tecnico/IMPLEMENTACAO.md](docs/tecnico/IMPLEMENTACAO.md) |
-| Testes | [docs/tecnico/TESTES.md](docs/tecnico/TESTES.md) |
+| Testes (38 auto) | [docs/tecnico/TESTES.md](docs/tecnico/TESTES.md) |
+| Resultados testes | [docs/tecnico/RESULTADOS_TESTES.md](docs/tecnico/RESULTADOS_TESTES.md) |
 | GTM / GA4 | [docs/tecnico/GTM_SETUP.md](docs/tecnico/GTM_SETUP.md) |
 
 ### Planos de campanha por nicho
