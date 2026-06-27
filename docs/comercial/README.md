@@ -9,6 +9,15 @@ Plataforma **Pay Per Use** multi-nicho: saúde, veterinária, odontologia, jurí
 | [PADROES.md](./PADROES.md) | Nomenclatura, disclaimers de ROI, regras de UTM |
 | [KPIS_DATALAYER.md](./KPIS_DATALAYER.md) | KPIs globais e eventos `dataLayer` (GTM/GA4) |
 | [BATTLE_CARD_PLANO_FECHADO.md](./BATTLE_CARD_PLANO_FECHADO.md) | Battle card genérico vs. ERP/plano fechado |
+| [UTM_URLS.csv](./UTM_URLS.csv) | URLs com UTM por nicho (hero, roi, contato) |
+
+## Documentação técnica
+
+| Documento | Descrição |
+|-----------|-----------|
+| [../tecnico/IMPLEMENTACAO.md](../tecnico/IMPLEMENTACAO.md) | Landing Vite, dataLayer, deploy Netlify |
+| [../tecnico/TESTES.md](../tecnico/TESTES.md) | Suites Vitest e smoke tests |
+| [../tecnico/GTM_SETUP.md](../tecnico/GTM_SETUP.md) | Tags GTM/GA4 para o funil |
 
 ## Planos de campanha por nicho
 

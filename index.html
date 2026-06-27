@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sistema Bibi - ServiceOS v2.0 — plataforma Pay Per Use multi-nicho para saúde, vet, odonto, jurídico, spa e educação."
+    />
+    <title>Sistema Bibi - ServiceOS v2.0</title>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+    </script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <p class="brand">Sistema Bibi - ServiceOS <span>v2.0</span></p>
+        <nav aria-label="Principal">
+          <a href="#top" data-nav="hero">Início</a>
+          <a href="#roi" data-nav="roi">ROI</a>
+          <a href="#contato" data-nav="contato">Demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container" aria-labelledby="hero-headline">
+        <p class="eyebrow">Nicho: <strong id="segment-label">Saúde</strong> · Pay Per Use</p>
+        <h1 id="hero-headline">Clínicas sem licença fixa de ERP</h1>
+        <p id="hero-subheadline" class="lead">
+          Agendamento, convênios e financeiro em Pay Per Use — pague por procedimento, não por cadeira vazia.
+        </p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" data-cta="hero">Agendar demo 15 min</button>
+          <a href="#roi" class="btn btn-secondary" data-nav="roi">Simular ROI modelado</a>
+        </div>
+        <p class="meta">Comparativo vs. <span id="competitor-label">TOTVS Saúde / MV</span></p>
+      </section>
+
+      <section id="roi" class="section container" aria-labelledby="roi-title">
+        <h2 id="roi-title">Calculadora de ROI modelado</h2>
+        <p class="section-intro">
+          Cenário ilustrativo (~87% no benchmark documentado). Valide com seus números — não é promessa de resultado.
+        </p>
+        <form id="roi-form" class="card form-grid">
+          <label>
+            <span id="porte-label">Vidas / beneficiários</span>
+            <input id="porte-input" name="porte" type="number" min="1" required />
+          </label>
+          <label>
+            <span id="unidades-label">Procedimentos/mês</span>
+            <input id="unidades-input" name="unidades" type="number" min="1" required />
+          </label>
+          <label class="checkbox full">
+            <input id="roi-disclaimer-check" type="checkbox" required />
+            Li e entendo que o ROI é um cenário modelado (inferência), não uma garantia.
+          </label>
+          <button type="submit" class="btn btn-primary full">Calcular cenário</button>
+        </form>
+        <div id="roi-result" class="card result" hidden></div>
+      </section>
+
+      <section id="contato" class="section container" aria-labelledby="contato-title">
+        <h2 id="contato-title">Solicitar demo qualificada</h2>
+        <p class="section-intro">Meta da campanha: demo de 15 min com decisor ou influenciador direto.</p>
+        <form id="contact-form" class="card form-grid">
+          <label>
+            Nome
+            <input name="nome" type="text" required autocomplete="name" />
+          </label>
+          <label>
+            E-mail corporativo
+            <input name="email" type="email" required autocomplete="email" />
+          </label>
+          <label>
+            Cargo
+            <input name="cargo" type="text" required placeholder="CFO, Sócio, Diretor..." />
+          </label>
+          <label>
+            Empresa
+            <input name="empresa" type="text" required autocomplete="organization" />
+          </label>
+          <label class="checkbox full">
+            <input id="form-disclaimer-check" type="checkbox" required />
+            Aceito que projeções de ROI (~87%) são cenários modelados documentados em docs/comercial/.
+          </label>
+          <button type="submit" class="btn btn-primary full">Solicitar demo</button>
+        </form>
+        <p id="form-feedback" class="feedback" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Sistema Bibi - ServiceOS v2.0 · Pay Per Use multi-nicho</p>
+        <p class="disclaimer">*ROI ~87% = cenário modelado (inferência). Não constitui promessa comercial.</p>
+      </div>
+    </footer>
+
+    <button type="button" class="sticky-cta" data-cta="sticky" aria-label="Agendar demo">Demo 15 min</button>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

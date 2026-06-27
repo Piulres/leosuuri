@@ -17,7 +17,9 @@ Referência global. Cada nicho define metas específicas em `docs/segmentos/{nic
 
 ## Eventos dataLayer
 
-Implementar via GTM. Substituir `{segment}` pelo valor do nicho (`medical`, `vet`, etc.).
+Implementado em `src/analytics/dataLayer.ts` e consumido pela landing (`src/ui/app.ts`). Configurar tags no GTM conforme [GTM_SETUP.md](../tecnico/GTM_SETUP.md).
+
+Substituir `{segment}` pelo valor do nicho (`medical`, `vet`, etc.).
 
 ### Page view segmentado
 

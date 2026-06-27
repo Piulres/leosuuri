@@ -1,21 +1,54 @@
 # leosuuri
 
-Repositório do **Sistema Bibi - ServiceOS v2.0** — plataforma Pay Per Use multi-nicho.
+**Sistema Bibi - ServiceOS v2.0** — plataforma Pay Per Use multi-nicho (saúde, vet, odonto, jurídico, spa, educação).
 
-## Documentação comercial
+## Quick start
+
+```bash
+npm install
+npm run dev      # landing em http://localhost:5173
+npm run test     # testes Vitest
+npm run build    # build Netlify → dist/
+```
+
+### URLs de teste por nicho
+
+- `/?utm_segment=medical`
+- `/?utm_segment=vet`
+- `/?utm_segment=dental`
+- `/?utm_segment=legal`
+- `/?utm_segment=spa`
+- `/?utm_segment=education`
+
+## Documentação
+
+### Comercial
 
 | Recurso | Caminho |
 |---------|---------|
 | Índice comercial | [docs/comercial/README.md](docs/comercial/README.md) |
 | Padrões (UTM, ROI, nomenclatura) | [docs/comercial/PADROES.md](docs/comercial/PADROES.md) |
 | KPIs e dataLayer | [docs/comercial/KPIS_DATALAYER.md](docs/comercial/KPIS_DATALAYER.md) |
+| URLs UTM (CSV) | [docs/comercial/UTM_URLS.csv](docs/comercial/UTM_URLS.csv) |
 | Battle card genérico | [docs/comercial/BATTLE_CARD_PLANO_FECHADO.md](docs/comercial/BATTLE_CARD_PLANO_FECHADO.md) |
+
+### Técnico
+
+| Recurso | Caminho |
+|---------|---------|
+| Implementação | [docs/tecnico/IMPLEMENTACAO.md](docs/tecnico/IMPLEMENTACAO.md) |
+| Testes | [docs/tecnico/TESTES.md](docs/tecnico/TESTES.md) |
+| GTM / GA4 | [docs/tecnico/GTM_SETUP.md](docs/tecnico/GTM_SETUP.md) |
 
 ### Planos de campanha por nicho
 
-- [Medical (Saúde)](docs/segmentos/medical/COMERCIAL.md)
-- [Vet (Veterinária)](docs/segmentos/vet/COMERCIAL.md)
-- [Dental (Odontologia)](docs/segmentos/dental/COMERCIAL.md)
-- [Legal (Jurídico)](docs/segmentos/legal/COMERCIAL.md)
-- [Spa (Estética / Wellness)](docs/segmentos/spa/COMERCIAL.md)
-- [Education (Educação)](docs/segmentos/education/COMERCIAL.md)
+- [Medical](docs/segmentos/medical/COMERCIAL.md)
+- [Vet](docs/segmentos/vet/COMERCIAL.md)
+- [Dental](docs/segmentos/dental/COMERCIAL.md)
+- [Legal](docs/segmentos/legal/COMERCIAL.md)
+- [Spa](docs/segmentos/spa/COMERCIAL.md)
+- [Education](docs/segmentos/education/COMERCIAL.md)
+
+## Deploy
+
+Configuração Netlify em [netlify.toml](netlify.toml): build `npm run build`, publish `dist/`.
